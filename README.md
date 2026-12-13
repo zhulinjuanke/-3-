@@ -1,6 +1,11 @@
 # PokéRNG Studio · GBA 0.2.3 测试版
 
 适用于 Windows 64 位。完整解压 ZIP，保持程序和 _internal 文件夹在一起，双击 PokeRNG-GBA-02.exe。程序内置 VBA-M，无需安装 Python。请自行准备游戏和存档。
+## 📥 下载
+
+前往 GitHub Releases 页面下载最新版本：
+
+[**点击下载最新版本（Releases）**](https://github.com/zhulinjuanke/-3-/releases/tag/%E5%AE%9D%E5%8F%AF%E6%A2%A6)
 
 ## 快速捕捉
 
