@@ -3,6 +3,7 @@
 Windows x64 版。完整解压至可写文件夹，运行 **PokeRNG-Studio-071-beta.exe**。请自备游戏和备份存档。第三世代保留。
 
 > **下载地址**：[PokéRNG Studio 0.7.1 Beta (GitHub Releases)](https://github.com/zhulinjuanke/-3-/releases/tag/Pokemon)
+> 测试版本，gba全刷闪已经跑通，nds世代受帧数推进影响，常规遇敌刷闪成功率只有70%左右，但是定点宝可梦/定点神兽/游走宝可梦/甜甜香气指定宝可梦/赠送宝可梦（初始宝可梦）都可以使用https://www.pokemonrng.com/zh-dppt-advance-rng/记录的聒噪鸟大法，不受影响，欢迎大家下载测试，目前正在修复bug和提升易用性中
 
 ## 0.7.1 现场操作
 
