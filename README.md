@@ -6,6 +6,8 @@ Windows 64 位 · 整合包 0.7.9 · 第三至第五世代
 **下载链接**
 https://github.com/zhulinjuanke/-3-/releases/tag/%E5%AE%9D%E5%8F%AF%E6%A2%A6%E4%B8%89%E5%9B%9B%E4%BA%94%E4%BB%A3%E4%B9%B1%E6%95%B0%E5%B7%A5%E5%85%B7
 
+**选择PokeRNG-Studio-079-Windows-x64.zip（真有人下错的）**
+
 选好想遇见的宝可梦，勾选「必须闪光」，就可以从当前地点搜索目标。想进一步挑选个体，还可以指定性格、性别、特性、PID 和六项个体值。支持自动定位的场景会根据游戏实际的乱数状态推进，触发后读取个体并保护成果。
 
 ![启动器中的 GBA 正式版与 NDS 测试版](docs/images/home.png)
