@@ -147,3 +147,6 @@ https://github.com/zhulinjuanke/-3-/releases/tag/%E5%AE%9D%E5%8F%AF%E6%A2%A6%E4%
 在 Releases 中下载同版的 `PokeRNG-Studio-079-Source.zip`。Windows 包内的 `source/` 也包含程序源码、测试、原生引擎源码归档及构建入口。参阅[构建说明](docs/BUILD_NDS.md)、[第三方声明](docs/THIRD_PARTY.md)和[修改记录](CHANGELOG.md)。发布附件的 SHA-256 见 `SHA256.txt`。
 
 本版使用 PokéFinder、VBA-M、py-desmume、SDL2、PySide6 等组件。各组件保留原作者版权和适用许可证，相关文本见发行包的 `licenses/`、`docs/` 及对应源码归档。本项目为非官方玩家工具，与任天堂、Game Freak 和 The Pokémon Company 无隶属关系。宝可梦相关名称与商标归各权利人所有。发行包不含游戏 ROM、玩家存档或快照。
+
+
+**螺旋塔顶艾姆利多**　黑2/白2支持左、右、上方站位，不能从下方对话。程序会自动处理多次按A和读档消耗偏差。
